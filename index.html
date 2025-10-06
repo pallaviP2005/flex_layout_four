@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .main-cont{
+            background-color: skyblue;
+            width: 100%;
+            height: 100vh;
+            padding: 10px;
+        }
+
+        header{
+            width: 100%;
+            height: 20%;
+            background-color: rgb(5, 92, 95);
+            border: 10px solid skyblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        .b1{
+            width: 100%;
+            height: 60%;
+            background-color: skyblue;
+            display: flex;
+            
+        }
+
+        .as1{
+            width: 30%;
+            height: 100%;
+            background-color: green;
+            border: 10px solid skyblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .as2{
+            width: 70%;
+            height: 100%;
+            background-color: orange;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+           border: 10px solid skyblue;
+        }
+
+        .as2child-parent{
+            width: 100%;
+            height: 45%;
+            background-color: orange;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: flex-end;
+            padding: 10px;
+
+        }
+
+        .as2child1{
+            width: 34%;
+            height: 100%;
+            background-color: yellow;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 10px solid orange;
+          
+        }
+       
+      
+         .as2child2{
+            width: 34%;
+            height: 100%;
+            background-color: yellow;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 10px solid orange;
+        }
+
+        .as2child3{
+            width: 34%;
+            height: 100%;
+            background-color: yellow;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 10px solid orange;
+        }
+   
+
+        footer{
+            width: 100%;
+            height: 20%;
+            background-color: rgb(5, 44, 153);
+            border: 10px solid skyblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1{
+            color: white;
+        }
+        
+
+        
+    </style>
+</head>
+<body>
+    <div class="main-cont">
+        
+        <header> 
+            
+            <h1> Header </h1> 
+        
+        </header>
+
+        <div class="b1">
+
+            <aside class="as1"> 
+
+                <h1>Aside </h1>  
+
+            </aside>
+           
+            <aside class="as2"> 
+
+                <h1> Articles </h1>
+
+              <div class="as2child-parent"> 
+
+                <div class="as2child1">
+
+                     <h1>Image</h1> 
+
+                </div>
+
+                <div class="as2child2">
+
+                     <h1>Image</h1>
+
+                </div>
+
+                <div class="as2child3">
+                    
+                    <h1>Image</h1> 
+                
+                </div>
+
+            </div>
+
+            </aside>
+
+        </div>
+
+        <footer> 
+
+            <h1> Footer </h1> 
+
+        </footer>
+    </div>
+</body>
+</html>
